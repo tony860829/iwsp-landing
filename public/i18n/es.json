@@ -85,13 +85,12 @@
     "team": {
       "kicker": "Nuestro equipo",
       "title": "Las personas detrás de tu proyecto",
-      "subtitle": "Un equipo multidisciplinario que combina diseño, tecnología y marketing para llevar tu negocio al siguiente nivel.",
-      "designTitle": "Diseñadores",
-      "designText": "Diseño visual y experiencia de usuario que convierten visitantes en clientes.",
-      "devTitle": "Desarrolladores de software",
-      "devText": "Código moderno, rápido y escalable que da vida a cada proyecto.",
-      "mktTitle": "Especialistas en marketing",
-      "mktText": "Estrategias de SEO, anuncios y contenido que hacen crecer tu negocio."
+      "subtitle": "Un equipo multidisciplinario que combina diseñadores, desarrolladores y especialistas de marketing para llevar tu negocio al siguiente nivel.",
+      "roleClaudia": "Analista y especialista de marketing",
+      "roleDavid": "Diseñador principal",
+      "roleLuisMiguel": "Arquitecto y programador principal",
+      "roleSalvador": "Gerente de proyectos",
+      "tagline": "¡Somos Info Web Solutions, el plus se lo damos a tu negocio!"
     },
     "cta": {
       "title": "¿Listo para llevar tu negocio al siguiente nivel?",

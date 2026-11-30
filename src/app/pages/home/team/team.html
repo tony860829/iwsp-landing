@@ -7,18 +7,22 @@
     </header>
 
     <div class="team__grid">
-      @for (crew of crews; track crew.title) {
+      @for (member of members; track member.name) {
         <article class="team__card">
-          <figure class="team__media">
-            <span class="team__initials">{{ crew.initials }}</span>
-            <img [src]="crew.image" [alt]="crew.title | transloco" loading="lazy" (error)="($any($event.target)).style.display = 'none'" />
-          </figure>
-          <div class="team__body">
-            <h3>{{ crew.title | transloco }}</h3>
-            <p>{{ crew.text | transloco }}</p>
-          </div>
+          <img
+            class="team__photo"
+            [src]="member.image"
+            [alt]="member.name"
+            width="480"
+            height="480"
+            loading="lazy"
+          />
+          <h3>{{ member.name }}</h3>
+          <p>{{ member.role | transloco }}</p>
         </article>
       }
     </div>
+
+    <p class="team__tagline">{{ 'home.team.tagline' | transloco }}</p>
   </div>
 </section>

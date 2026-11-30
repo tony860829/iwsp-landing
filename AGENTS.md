@@ -62,7 +62,7 @@ src/app/
                               # post.html/post.ts (detalle + comentarios + form);
                               # /blog prerendered, /blog/:title RenderMode.Server
 src/environments/             # environment.ts + environment.development.ts
-public/images/                # hero.webp, design.webp, development.webp, marketing.webp (IA), logo.png, logo-orange.png
+public/images/                # hero.webp, team-{claudia,david,luis-miguel,salvador}.webp (fotos reales del equipo, 480px, circulares con borde degradado y esquinas transparentes), logo.png, logo-orange.png
 public/i18n/en.json, es.json # traducciones Transloco
 public/sitemap.xml, public/robots.txt
 ```
@@ -70,6 +70,7 @@ public/sitemap.xml, public/robots.txt
 ## Estado actual (hecho)
 - Sistema de diseño en `src/styles.scss` (variables CSS, `.container`, `.section`, `.section--dark/--light`, botones).
 - Home completo con 8 secciones según el mockup provisto por el usuario.
+- Sección Team (home): 4 tarjetas de personas reales (Claudia, David, Luis Miguel, Salvador) con foto, nombre (no se traduce) y rol (`home.team.role*`, EN/ES), más la frase `home.team.tagline` debajo. Ya no hay textos descriptivos por área.
 - Services/Pricing/Contact conectados al backend con estados loading/error/empty.
 - **Blog** (`/blog` + `/blog/:title`): lista con tarjetas (imagen, badge de categoría, fecha, excerpt), detalle con contenido Quill, comentarios y formulario; i18n EN/ES (`blog.*`, `header.blog`, `seo.blog`), fechas localizadas con Intl, SEO reactivo (detalle con título dinámico) y canonical por página.
 - SEO completo + prerender (`app.routes.server.ts` → `RenderMode.Prerender` para `**`, `RenderMode.Server` para `blog/:title`) + sitemap (+`/blog`) + robots.

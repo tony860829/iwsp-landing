@@ -1,11 +1,10 @@
 import { Component } from '@angular/core';
 import { TranslocoPipe } from '@jsverse/transloco';
 
-interface Crew {
+interface Member {
   image: string;
-  initials: string;
-  title: string;
-  text: string;
+  name: string;
+  role: string;
 }
 
 @Component({
@@ -15,25 +14,11 @@ interface Crew {
   styleUrl: './team.scss',
 })
 export class Team {
-  // AI images in /public/images/
-  protected readonly crews: Crew[] = [
-    {
-      image: 'images/design.webp',
-      initials: 'D',
-      title: 'home.team.designTitle',
-      text: 'home.team.designText',
-    },
-    {
-      image: 'images/development.webp',
-      initials: 'DEV',
-      title: 'home.team.devTitle',
-      text: 'home.team.devText',
-    },
-    {
-      image: 'images/marketing.webp',
-      initials: 'MKT',
-      title: 'home.team.mktTitle',
-      text: 'home.team.mktText',
-    },
+  // Team photos in /public/images/ (circular, transparent corners)
+  protected readonly members: Member[] = [
+    { image: 'images/team-claudia.webp', name: 'Claudia', role: 'home.team.roleClaudia' },
+    { image: 'images/team-david.webp', name: 'David', role: 'home.team.roleDavid' },
+    { image: 'images/team-luis-miguel.webp', name: 'Luis Miguel', role: 'home.team.roleLuisMiguel' },
+    { image: 'images/team-salvador.webp', name: 'Salvador', role: 'home.team.roleSalvador' },
   ];
 }
